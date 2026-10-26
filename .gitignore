@@ -1,0 +1,31 @@
+# --- Go Compiled Binaries & Outputs ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+bin/
+dist/
+
+# --- Dependency Management ---
+# Keep go.sum tracked, but ignore vendor folder if you use 'go mod vendor'
+# vendor/
+
+# --- Local Environment & Secret Files ---
+.env
+.env.local
+*.secret
+
+# --- Editor / IDE Specific ---
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# GoLand / JetBrains
+.idea/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
