@@ -21,4 +21,10 @@ func main() {
 		fmt.Println("Access Granted")
 	}
 
+	if wt := 107; wt >= 100 {
+		fmt.Println("Person is overweight,", wt, "kgs")
+	}
+
+	// Go does not have ternary operator , so use normal if else.
+
 }
