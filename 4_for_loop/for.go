@@ -4,7 +4,7 @@ import "fmt"
 
 // for , only loop in Go
 
-func main(){
+func main() {
 
 	// while loop
 	// i:=1
@@ -20,18 +20,17 @@ func main(){
 
 	// clasic for loop
 	var i float32
-	for i=0;i<3;i+=0.5 {
-		if i==2{
+	for i = 0; i < 3; i += 0.5 {
+		if i == 2 {
 			continue
 		}
 		fmt.Println(i)
 	}
 
-	// range 
+	// range
 
-	for i:= range 11{
+	for i := range 11 {
 		fmt.Println(i)
 	}
-
 
 }
