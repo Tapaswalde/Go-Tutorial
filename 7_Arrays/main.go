@@ -28,4 +28,7 @@ func main() {
 	nums := [3]int{1, 2, 3}
 	fmt.Println(nums)
 
+	numsd := [2][2]int{{1,2},{5,6}}
+	fmt.Println(numsd)
+
 }
